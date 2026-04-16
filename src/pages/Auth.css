@@ -1,0 +1,86 @@
+.auth-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f3f3f3;
+}
+
+.auth-box {
+  display: flex;
+  width: 850px;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* LEFT SIDE */
+.auth-left {
+  width: 45%;
+  background: url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600") center/cover;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+}
+
+.overlay h2 {
+  margin: 0;
+}
+
+.overlay p {
+  font-size: 14px;
+}
+
+/* RIGHT SIDE */
+.auth-right {
+  width: 55%;
+  padding: 40px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close {
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.auth-right input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.auth-right button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 30px;
+  background: #ff5200;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.auth-right button:hover {
+  background: #e04a00;
+}
+
+.switch {
+  margin-top: 15px;
+  text-align: center;
+  color: #007bff;
+  cursor: pointer;
+}

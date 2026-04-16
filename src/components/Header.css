@@ -1,0 +1,72 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 40px;
+  background: white;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* LOGO */
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  color: #ff5200;
+}
+
+/* LINKS */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  position: relative;
+}
+
+/* HOVER */
+.nav-links a:hover {
+  color: #ff5200;
+}
+
+/* CART */
+.cart {
+  font-size: 20px;
+  position: relative;
+}
+
+/* BADGE FIX */
+.badge {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+
+  background: #ff5200;
+  color: white;
+
+  font-size: 10px;
+  padding: 3px 6px;
+  border-radius: 50%;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+  background: #ff5200;
+  color: white !important;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+.login-btn:hover {
+  background: #e04a00;
+}
